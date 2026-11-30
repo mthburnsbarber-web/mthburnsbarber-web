@@ -15,6 +15,17 @@ I build workflow automation, internal business applications, APIs, data platform
 
 [Follow the build notes on Substack](https://michaelbarbertech.substack.com/).
 
+## Latest
+
+| When | What |
+| --- | --- |
+| Nov 30, 2026 | [Ace examples](https://github.com/black-label-tec/ace-examples/releases/tag/v1.0.0) and [Utah examples](https://github.com/black-label-tec/utah-examples/releases/tag/v1.0.0): small programs for both APIs and MCP servers, tested every Monday against the live service |
+| Nov 30, 2026 | [Browser 1.3.1, Presence 1.0.2, Site audit 1.1.3](https://github.com/mthburnsbarber-web/black-label-plugins/releases/tag/v1.3.1): plugins for Claude Code and Codex |
+| Nov 30, 2026 | [dkim-doctor 1.1.0](https://github.com/mthburnsbarber-web/dkim-doctor/releases/tag/v1.1.0): a domain that sends no mail is one line, not 28 false problems |
+| Nov 30, 2026 | First releases of [holler](https://github.com/mthburnsbarber-web/holler/releases), [webkit-jank](https://github.com/mthburnsbarber-web/webkit-jank/releases), [missing-lcp](https://github.com/mthburnsbarber-web/missing-lcp/releases), [conmon-kit](https://github.com/mthburnsbarber-web/conmon-kit/releases), [polite-fetch](https://github.com/mthburnsbarber-web/polite-fetch/releases), [brand-from-url](https://github.com/mthburnsbarber-web/brand-from-url/releases), [worker-version-pull](https://github.com/mthburnsbarber-web/worker-version-pull/releases) and [worker-version-verify](https://github.com/mthburnsbarber-web/worker-version-verify/releases) |
+
+Open questions, where an answer changes the tool: [which MCP tools should be gated?](https://github.com/mthburnsbarber-web/gated-mcp/discussions/1) · [which exam is missing?](https://github.com/mthburnsbarber-web/ai-study-prompts/discussions/1) · [what should a coding agent say out loud?](https://github.com/mthburnsbarber-web/holler/discussions/1)
+
 ## Public work
 
 - [BlackLabel Tech](https://blacklabeltec.com/) — canonical company site
