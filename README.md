@@ -1,8 +1,16 @@
 # Michael Barber
 
-Founder of [BlackLabel Tech](https://blacklabeltec.com/michael-barber), a Gulf Shores, Alabama-based AI automation and custom software company.
+I’m the founder of [Black Label Tech](https://github.com/black-label-tec) in Gulf Shores, Alabama. I build tools for the awkward parts of working with AI agents: missing a permission prompt, losing a decision in a long chat or finding out what a tool actually does.
 
-I build workflow automation, internal business applications, APIs, data platforms, native software, and the operating infrastructure behind BlackLabel's public product network.
+**[Is that read-only?](https://black-label-tec.github.io/ace-examples/)** Try six decisions from the Ace catalog. Saving an email draft and rendering Markdown share the same flag. Would you put them in the same category? [Compare notes on GitHub](https://github.com/black-label-tec/ace-examples/discussions).
+
+## Three tools to try
+
+- [holler](https://github.com/mthburnsbarber-web/holler) — hear which project needs your attention without watching every terminal.
+- [Black Label Browser](https://github.com/mthburnsbarber-web/black-label-plugins) — keep an agent’s browser work separate from your pointer and keyboard.
+- [missing-lcp](https://github.com/mthburnsbarber-web/missing-lcp) — investigate why a page looks loaded but records no Largest Contentful Paint.
+
+Follow me here for new tools and the engineering notes behind them.
 
 ## Start here
 
@@ -19,6 +27,7 @@ I build workflow automation, internal business applications, APIs, data platform
 
 | When | What |
 | --- | --- |
+| Dec 11, 2026 | [Is that read-only?](https://black-label-tec.github.io/ace-examples/) — a six-question challenge and a searchable snapshot of 1,538 actions. [Source](https://github.com/black-label-tec/ace-examples) |
 | Nov 30, 2026 | [Ace examples](https://github.com/black-label-tec/ace-examples/releases/tag/v1.0.0) and [Utah examples](https://github.com/black-label-tec/utah-examples/releases/tag/v1.0.0): small programs for both APIs and MCP servers, tested every Monday against the live service |
 | Nov 30, 2026 | [Browser 1.3.1, Presence 1.0.2, Site audit 1.1.3](https://github.com/mthburnsbarber-web/black-label-plugins/releases/tag/v1.3.1): plugins for Claude Code and Codex |
 | Nov 30, 2026 | [dkim-doctor 1.1.0](https://github.com/mthburnsbarber-web/dkim-doctor/releases/tag/v1.1.0): a domain that sends no mail is one line, not 28 false problems |
