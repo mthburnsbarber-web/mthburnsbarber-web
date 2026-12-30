@@ -37,6 +37,8 @@ Open questions, where an answer changes the tool: [which MCP tools should be gat
 
 ## Public work
 
+- [Utah](https://aithatsee.com/) — AI workspace for software engineering and authorized security research; [API and MCP documentation](https://aithatsee.com/utah/developers).
+
 - [BlackLabel Tech](https://blacklabeltec.com/) — canonical company site
 - [Free public resources](FREE.md) — tools, checklists, templates, and prompt
   packs published on GitHub
