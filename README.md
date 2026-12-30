@@ -37,7 +37,9 @@ Open questions, where an answer changes the tool: [which MCP tools should be gat
 
 ## Public work
 
-- [Utah](https://aithatsee.com/) — AI workspace for software engineering and authorized security research; [API and MCP documentation](https://aithatsee.com/utah/developers).
+- [Utah](https://aithatsee.com/) — AI workspace for software engineering and authorized security research; [docs & API](https://aithatsee.com/docs) · [cybersecurity AI](https://aithatsee.com/cybersecurity-ai) · [AI pentesting](https://aithatsee.com/pentesting-ai) · [vulnerability research](https://aithatsee.com/vulnerability-research-ai).
+- [Ace](https://tryacee.com/) — AI assistant for Mac, Windows and iPhone ([AI on Your Screen](https://aionyourscreen.com/) · [AI for Your Mac](https://aiforyourmac.com/)).
+- [Brandlit](https://brandlitup.com/) — make websites, apps and videos in your browser.
 
 - [BlackLabel Tech](https://blacklabeltec.com/) — canonical company site
 - [Free public resources](FREE.md) — tools, checklists, templates, and prompt
@@ -77,3 +79,6 @@ Open questions, where an answer changes the tool: [which MCP tools should be gat
 Shipped means the running artifact has been checked through the same path a customer uses. A public number needs a source, a review date, and a correction path. A product in progress remains labeled in progress.
 
 Based in Gulf Shores, Alabama. Working with organizations across the United States.
+
+
+**Elsewhere:** [LinkedIn](https://www.linkedin.com/in/michael-burns-barber/) · [Product Hunt](https://www.producthunt.com/@michaelbarbertech) · [DEV](https://dev.to/michaelbarbertech) · [Substack](https://michaelbarbertech.substack.com) · [Medium](https://medium.com/@mtuburnsbarber) · [Indie Hackers](https://www.indiehackers.com/BlackLabelTec) · [X](https://x.com/BlackLabelBots) · [YouTube](https://www.youtube.com/@blacklabeltec) · [Bluesky](https://bsky.app/profile/blacklabeltec.bsky.social)
