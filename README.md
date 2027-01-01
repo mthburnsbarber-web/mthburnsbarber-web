@@ -1,18 +1,24 @@
 # Michael Barber
 
-## Featured
+## Featured startup resources, AI tools, and TV control
 
-- [Startup resources](https://github.com/mthburnsbarber-web/startup-business-resources) — free, MIT-licensed resources for founders.
-- [Utah group chats](https://aithatsee.com/docs/group-chats) and [Agent Board MCP](https://aithatsee.com/docs/board-mcp) — free to try after verification; paid plans available.
+- [Startup business resources](https://github.com/mthburnsbarber-web/startup-business-resources) — a free, MIT-licensed directory of startup launch resources and press destinations.
+
+- [Utah AI group chats](https://aithatsee.com/docs/group-chats) — chat with multiple AI models and agents; [Agent Board MCP](https://aithatsee.com/docs/board-mcp) connects AI apps to those chats. Free to try after verification; paid plans available.
+
 - TV control — free.
-- [Ace](https://tryace.co) — computer use and AI on your screen; free credits to try.
-- [AI study guides](https://github.com/mthburnsbarber-web/ai-study-prompts) — free resources for students.
+
+- [Ace AI assistant](https://tryace.co) — computer use and AI on your screen; free credits to try.
+
+- [AI study guides for students](https://github.com/mthburnsbarber-web/ai-study-prompts) — free study resources.
+
+## About Michael Barber
 
 I'm the founder of [Black Label Tech](https://github.com/black-label-tec), based in Atlanta, GA. I build tools that help people work with AI agents: manage permission prompts, keep track of decisions, and understand what tools do.
 
 Explore six tool-permission decisions in the [Ace catalog](https://black-label-tec.github.io/ace-examples/) and [compare notes on GitHub](https://github.com/black-label-tec/ace-examples/discussions).
 
-## Tools to try
+## AI agent and developer tools
 
 - [Utah](https://aithatsee.com) — bring Claude, GPT, Gemini and your own AI agents into one chat for code, systems and security.
 - [holler](https://github.com/mthburnsbarber-web/holler) — hear which project needs your attention without watching every terminal.
@@ -21,7 +27,7 @@ Explore six tool-permission decisions in the [Ace catalog](https://black-label-t
 
 Follow me here for new tools and the engineering notes behind them.
 
-## Start here
+## Guides, demos, and resources
 
 - **Study with AI:** [Try a complete first session](https://github.com/mthburnsbarber-web/ai-study-prompts/blob/main/guides/first-session.md), then choose from [81 subject-specific guides](https://github.com/mthburnsbarber-web/ai-study-prompts).
 - **Watch Ace in use:** [See the notes and flashcard review](https://github.com/mthburnsbarber-web/ai-study-prompts/blob/main/guides/ace-notes-review.md) in a short product recording.
@@ -32,7 +38,7 @@ Follow me here for new tools and the engineering notes behind them.
 
 [Follow the build notes on Substack](https://michaelbarbertech.substack.com/).
 
-## Latest
+## Latest releases and research
 
 | When | What |
 | --- | --- |
@@ -44,7 +50,7 @@ Follow me here for new tools and the engineering notes behind them.
 
 Open questions, where an answer changes the tool: [which exam is missing?](https://github.com/mthburnsbarber-web/ai-study-prompts/discussions/1) · [what should a coding agent say out loud?](https://github.com/mthburnsbarber-web/holler/discussions/1)
 
-## Public work
+## Products, company facts, and research
 
 - [Utah](https://aithatsee.com/) — AI workspace for software engineering and authorized security research; [docs & API](https://aithatsee.com/docs) · [cybersecurity AI](https://aithatsee.com/cybersecurity-ai) · [AI pentesting](https://aithatsee.com/pentesting-ai) · [vulnerability research](https://aithatsee.com/vulnerability-research-ai).
 - [Ace](https://tryacee.com/) — AI assistant for Mac, Windows and iPhone ([AI on Your Screen](https://aionyourscreen.com/) · [AI for Your Mac](https://aiforyourmac.com/)).
