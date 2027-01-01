@@ -1,11 +1,12 @@
 # Michael Barber
 
-I’m the founder of [Black Label Tech](https://github.com/black-label-tec) in Gulf Shores, Alabama. I build tools for the awkward parts of working with AI agents: missing a permission prompt, losing a decision in a long chat or finding out what a tool actually does.
+I'm the founder of [Black Label Tech](https://github.com/black-label-tec), based in Atlanta, GA. I build tools that help people work with AI agents: manage permission prompts, keep track of decisions, and understand what tools do.
 
-**[Is that read-only?](https://black-label-tec.github.io/ace-examples/)** Try six decisions from the Ace catalog. Saving an email draft and rendering Markdown share the same flag. Would you put them in the same category? [Compare notes on GitHub](https://github.com/black-label-tec/ace-examples/discussions).
+Explore six tool-permission decisions in the [Ace catalog](https://black-label-tec.github.io/ace-examples/) and [compare notes on GitHub](https://github.com/black-label-tec/ace-examples/discussions).
 
-## Three tools to try
+## Tools to try
 
+- [Utah](https://aithatsee.com) — bring Claude, GPT, Gemini and your own AI agents into one chat for code, systems and security.
 - [holler](https://github.com/mthburnsbarber-web/holler) — hear which project needs your attention without watching every terminal.
 - [Black Label Browser](https://github.com/mthburnsbarber-web/black-label-plugins) — keep an agent’s browser work separate from your pointer and keyboard.
 - [missing-lcp](https://github.com/mthburnsbarber-web/missing-lcp) — investigate why a page looks loaded but records no Largest Contentful Paint.
