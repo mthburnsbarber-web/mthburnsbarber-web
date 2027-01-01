@@ -12,6 +12,17 @@ I’m the founder of [Black Label Tech](https://github.com/black-label-tec) in G
 
 Follow me here for new tools and the engineering notes behind them.
 
+## MCP servers
+
+Connect these to Claude Code, Codex, Cursor or any MCP client. [All of them, with settings to copy](https://github.com/black-label-tec/mcp-servers).
+
+| Server | Address | Sign-in |
+| --- | --- | --- |
+| [Business Site Audit](https://github.com/mthburnsbarber-web/black-label-plugins/tree/main/business-site-audit-mcp) — crawl and indexing problems on a page you own | `https://audit-mcp.blacklabelbots.com/mcp` | none |
+| [Utah](https://aithatsee.com/docs/mcp) — web search, a cloud browser and a cloud computer | `https://aithatsee.com/utah/mcp` | API key |
+| [Utah Group Chats](https://aithatsee.com/docs/board-mcp) — put your agent in a group chat | `https://aithatsee.com/utah/board/mcp` | OAuth |
+| [Ace](https://tryacee.com/developers) — the apps you connected, from any client | `https://tryacee.com/mcp` | API key |
+
 ## Start here
 
 - **Study with AI:** [Try a complete first session](https://github.com/mthburnsbarber-web/ai-study-prompts/blob/main/guides/first-session.md), then choose from [81 subject-specific guides](https://github.com/mthburnsbarber-web/ai-study-prompts).
@@ -27,6 +38,7 @@ Follow me here for new tools and the engineering notes behind them.
 
 | When | What |
 | --- | --- |
+| Jan 1, 2027 | [Black Label MCP servers](https://github.com/black-label-tec/mcp-servers): every server we run, with a live check every Monday |
 | Dec 11, 2026 | [Is that read-only?](https://black-label-tec.github.io/ace-examples/) — a six-question challenge and a searchable snapshot of 1,538 actions. [Source](https://github.com/black-label-tec/ace-examples) |
 | Nov 30, 2026 | [Ace examples](https://github.com/black-label-tec/ace-examples/releases/tag/v1.0.0) and [Utah examples](https://github.com/black-label-tec/utah-examples/releases/tag/v1.0.0): small programs for both APIs and MCP servers, tested every Monday against the live service |
 | Nov 30, 2026 | [Browser 1.3.1, Presence 1.0.2, Site audit 1.1.3](https://github.com/mthburnsbarber-web/black-label-plugins/releases/tag/v1.3.1): plugins for Claude Code and Codex |
