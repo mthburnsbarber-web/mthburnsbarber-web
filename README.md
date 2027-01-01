@@ -38,6 +38,7 @@ Connect these to Claude Code, Codex, Cursor or any MCP client. [All of them, wit
 
 | When | What |
 | --- | --- |
+| Jan 1, 2027 | Twelve new open-source tools, among them [17 skills for coding agents](https://github.com/mthburnsbarber-web/agent-skills), [commit-hygiene](https://github.com/mthburnsbarber-web/commit-hygiene) and [css-pinned-scenes](https://github.com/mthburnsbarber-web/css-pinned-scenes): all of them are [in the table below](#tools-you-can-use) |
 | Jan 1, 2027 | [Black Label MCP servers](https://github.com/black-label-tec/mcp-servers): every server we run, with a live check every Monday |
 | Dec 11, 2026 | [Is that read-only?](https://black-label-tec.github.io/ace-examples/) — a six-question challenge and a searchable snapshot of 1,538 actions. [Source](https://github.com/black-label-tec/ace-examples) |
 | Nov 30, 2026 | [Ace examples](https://github.com/black-label-tec/ace-examples/releases/tag/v1.0.0) and [Utah examples](https://github.com/black-label-tec/utah-examples/releases/tag/v1.0.0): small programs for both APIs and MCP servers, tested every Monday against the live service |
@@ -67,6 +68,18 @@ Open questions, where an answer changes the tool: [which MCP tools should be gat
 
 | Tool | What it does |
 | --- | --- |
+| [agent-skills](https://github.com/mthburnsbarber-web/agent-skills) | 17 skills for Claude Code and Codex for the moments an agent goes wrong, each with a script that checks. |
+| [commit-hygiene](https://github.com/mthburnsbarber-web/commit-hygiene) | Stops secrets, credential files and merge markers before they are committed, and never prints what it found. |
+| [receipts-runbook](https://github.com/mthburnsbarber-web/receipts-runbook) | Runs a multi-step job from one file with a receipt for every step, and shows later whether one was changed. |
+| [vuln-sweep](https://github.com/mthburnsbarber-web/vuln-sweep) | Known vulnerabilities in many repositories at once, and how long each has been open. |
+| [site-mcp-worker](https://github.com/mthburnsbarber-web/site-mcp-worker) | Turns one website into a read-only MCP server: one file for a Cloudflare Worker. |
+| [edge-kit](https://github.com/mthburnsbarber-web/edge-kit) | Sticky A/B variants that no cache can mix up, and /go links that cannot become an open redirect. |
+| [css-pinned-scenes](https://github.com/mthburnsbarber-web/css-pinned-scenes) | Full-screen scenes that hand over to each other while you scroll, in one CSS file and no JavaScript. |
+| [details-menu](https://github.com/mthburnsbarber-web/details-menu) | A mobile menu that works before and without JavaScript, and closes the way people expect. |
+| [serp-fit](https://github.com/mthburnsbarber-web/serp-fit) | Checks every page of a sitemap for what a search result is made of. |
+| [near-dupe](https://github.com/mthburnsbarber-web/near-dupe) | Finds pages of one site that say nearly the same thing, and shows the passages they share. |
+| [indexnow-trickle](https://github.com/mthburnsbarber-web/indexnow-trickle) | Tells IndexNow about changed pages one at a time, and never twice for the same content. |
+| [phone-overflow](https://github.com/mthburnsbarber-web/phone-overflow) | Finds pages that scroll sideways on a phone, names the element that causes it, and lists targets too small for a finger. |
 | [agent-history](https://github.com/mthburnsbarber-web/agent-history) | Keeps and searches every Claude Code and Codex conversation on your machine, before the 30-day cleanup deletes them. |
 | [holler](https://github.com/mthburnsbarber-web/holler) | Your coding agents say it out loud when they need you: Claude Code hooks and Codex notify, macOS, Windows and Linux. |
 | [axdrive](https://github.com/mthburnsbarber-web/axdrive) | Drives any Mac app by what its controls say, through the Accessibility tree, for UI tests and agents. |
