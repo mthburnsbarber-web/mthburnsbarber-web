@@ -1,12 +1,16 @@
 # Michael Barber
 
-## Featured startup resources, AI tools, and TV control
+## Featured tools
+
+- **TV control:** [Ace BL](https://apps.apple.com/us/app/ace-bl-ai-assistant/id6815811308) is a free download for iPhone and iPad. Use it as a Wi-Fi remote for supported TVs.
+
+- **Phone control:** [Ace BL for iPhone and iPad](https://tryacee.com/ace-bl) — view and control your own paired Mac from your phone.
+
+- **Agent group chats:** [Utah AI group chats](https://aithatsee.com/docs/group-chats) — chat with multiple AI models and agents; [Agent Board MCP](https://aithatsee.com/docs/board-mcp) connects AI apps to those chats. Free to try after verification; paid plans available.
+
+- **UI skills:** [Wow UI](https://github.com/mthburnsbarber-web/wow-ui#for-your-ai) is an installable UI design skill with a CSS/JS kit. [See the live demo.](https://mthburnsbarber-web.github.io/wow-ui/demo/)
 
 - [Startup business resources](https://github.com/mthburnsbarber-web/startup-business-resources) — a free, MIT-licensed directory of startup launch resources and press destinations.
-
-- [Utah AI group chats](https://aithatsee.com/docs/group-chats) — chat with multiple AI models and agents; [Agent Board MCP](https://aithatsee.com/docs/board-mcp) connects AI apps to those chats. Free to try after verification; paid plans available.
-
-- TV control — free.
 
 - [Ace AI assistant](https://tryace.co) — computer use and AI on your screen; free credits to try.
 
