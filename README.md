@@ -1,5 +1,13 @@
 # Michael Barber
 
+## Featured
+
+- [Startup resources](https://github.com/mthburnsbarber-web/startup-business-resources) — free, MIT-licensed resources for founders.
+- [Utah group chats](https://aithatsee.com/docs/group-chats) and [Agent Board MCP](https://aithatsee.com/docs/board-mcp) — free to try after verification; paid plans available.
+- TV control — free.
+- [Ace](https://tryace.co) — computer use and AI on your screen; free credits to try.
+- [AI study guides](https://github.com/mthburnsbarber-web/ai-study-prompts) — free resources for students.
+
 I'm the founder of [Black Label Tech](https://github.com/black-label-tec), based in Atlanta, GA. I build tools that help people work with AI agents: manage permission prompts, keep track of decisions, and understand what tools do.
 
 Explore six tool-permission decisions in the [Ace catalog](https://black-label-tec.github.io/ace-examples/) and [compare notes on GitHub](https://github.com/black-label-tec/ace-examples/discussions).
@@ -89,7 +97,7 @@ Open questions, where an answer changes the tool: [which exam is missing?](https
 
 Shipped means the running artifact has been checked through the same path a customer uses. A public number needs a source, a review date, and a correction path. A product in progress remains labeled in progress.
 
-Based in Gulf Shores, Alabama. Working with organizations across the United States.
+Based in Atlanta, GA. Working with organizations across the United States.
 
 
 **Elsewhere:** [LinkedIn](https://www.linkedin.com/in/michael-burns-barber/) · [Product Hunt](https://www.producthunt.com/@michaelbarbertech) · [DEV](https://dev.to/michaelbarbertech) · [Substack](https://michaelbarbertech.substack.com) · [Medium](https://medium.com/@mtuburnsbarber) · [Indie Hackers](https://www.indiehackers.com/BlackLabelTec) · [X](https://x.com/BlackLabelBots) · [YouTube](https://www.youtube.com/@blacklabeltec) · [Bluesky](https://bsky.app/profile/blacklabeltec.bsky.social)
