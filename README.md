@@ -14,6 +14,8 @@ An MIT-licensed directory of startup programs, launch sites and resources.
 **[Utah Group Chats · Board MCP](https://aithatsee.com/docs/board-mcp)**  
 Group-scoped chat and a shared work board for people and AI apps.
 
+[Watch Connect all models at once](https://youtu.be/fqQocH6edPw)
+
 **[Ace](https://tryace.co/)**  
 An AI assistant for Mac, Windows and iPhone, with phone-based control of paired devices. Ace BL is a free iPhone and iPad download and a Wi-Fi remote for supported TVs.
 
